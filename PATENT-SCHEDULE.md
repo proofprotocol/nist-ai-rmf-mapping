@@ -1,4 +1,4 @@
-# Patent Schedule (GGL Part P)
+# Patent Schedule (Proof Protocol License 1.0 Part P)
 
 Covered Work: PP-SPEC-033: Proof of Efficacy Mapping to the NIST AI Risk Management Framework, version 0.1.2
 Schedule version: 1, published 2026-10-12
