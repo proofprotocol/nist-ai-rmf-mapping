@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-033: Proof of Efficacy Mapping to the NIST AI Risk Management Framework
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None

@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Status | DRAFT v0.1 |
-| Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
+| Author | Craig Thomas Ellrod |
 | Date | September 24, 2026 |
 | License | Apache License 2.0 |
 | Maps to | NIST AI 100-1, Artificial Intelligence Risk Management Framework (AI RMF 1.0), January 26, 2023 |
