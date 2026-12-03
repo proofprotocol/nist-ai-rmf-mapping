@@ -12,7 +12,7 @@
 ## Cite as
 
 Ellrod, C. (2026). PP-SPEC-033: Proof of Efficacy Mapping to the NIST AI Risk Management Framework.
-Proof Economy Standards Alliance (PESA). https://doi.org/10.5281/zenodo.22944728
+Zenodo. https://doi.org/10.5281/zenodo.22944728
 
 ---
 
