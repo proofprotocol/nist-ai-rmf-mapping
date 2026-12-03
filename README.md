@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | September 24, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | NIST AI 100-1, Artificial Intelligence Risk Management Framework (AI RMF 1.0), January 26, 2023 |
 | Referenced by | Connecticut Public Act 26-100, Section 47(c)(2)(D) application materials; Virginia HB 797 and Colorado 4 CCR 904-6 comments |
 
@@ -38,8 +38,8 @@ Terms used in this specification:
 
 - **Control:** any safeguard, mitigation, or protocol intended to prevent, detect, or respond to a harm (for example, an egress filter, a guardrail, or a crisis-response protocol).
 - **Attestation:** evidence produced by, or inside the control of, the party being assessed. Attestation can establish that a control exists. It cannot establish that the control works.
-- **Proof:** evidence corroborated by one or more parties structurally independent of the party being assessed. Structural independence is a hard requirement for valid corroboration.
-- **Proof of Efficacy:** corroborated evidence that a specific control, under adversarial conditions similar to deployment, performed as claimed.
+- **Proof:** evidence that meets the Proof Protocol requirements for proof (PP-SPEC-001 and PP-SPEC-014). Attestation alone is never Proof.
+- **Proof of Efficacy:** Proof that a specific control, under adversarial conditions similar to deployment, performed as claimed.
 - **Independent Proof of Efficacy Organization (IPEO):** a structurally independent party that produces Proof of Efficacy.
 
 ## 4. Metric Definitions
@@ -126,4 +126,4 @@ NIST has stated that AI RMF 1.0 is being revised. This mapping will be updated w
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*

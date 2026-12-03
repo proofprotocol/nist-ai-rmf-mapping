@@ -3,7 +3,7 @@
 The Proof Protocol specifications are not accepting contributions at this time.
 
 This includes pull requests, issues proposing changes to specification text, and
-derivative versions. The specifications Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+derivative versions. The specifications Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 and cite them with attribution, but you may not distribute modified versions.
 
 To report an error or request clarification, contact CraigEllrod@gmail.com.
