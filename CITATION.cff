@@ -5,8 +5,8 @@ authors:
   - family-names: Ellrod
     given-names: Craig
     affiliation: "Craig Thomas Ellrod"
-version: "0.1.2"
-date-released: 2026-09-24
+version: "0.2"
+date-released: "2026-12-07"
 doi: 10.5281/zenodo.22944728
 url: "https://proofprotocol.io"
 repository-code: "https://github.com/proofprotocol/nist-ai-rmf-mapping"
